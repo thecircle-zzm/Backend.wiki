@@ -1,5 +1,3 @@
-# Circle Backend
-
 ## Enviroment Variables
 - `MONGO` (config: `mongodb://localhost/thecircle`)
 - `PORT` (config: `8080`)
