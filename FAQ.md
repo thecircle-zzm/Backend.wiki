@@ -29,4 +29,4 @@ Socket.IO allows us to work with web sockets. Web sockets might be 'outdated', b
 Unfortunately, yes. The bitrate is currently not locked. A user is able to use any bitrate he/she wants. This is something that might cause issues in the future, since it isn't very scalable. 
 
 ## What is the recommended amount of system specifications?
-We were able to stream 50 different streams, with 50 viewers on each client, so a total of 2500 unique users (yes, that is right, **2500** users, on the most basic server in existence. Our project has been hosted on a 1GB RAM, 25GB HDD, 1 Core server. Perhaps that you will be able to run this project on your Smart Toaster in the future.  
+We were able to stream 50 different streams, with 50 viewers on each client, so a total of 2500 unique users (yes, that is right, **2500** users, on the most basic server in existence). Our project has been hosted on a 1GB RAM, 25GB HDD, 1 Core server. Perhaps that you will be able to run this project on your Smart Toaster in the future.  
