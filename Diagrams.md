@@ -1,7 +1,7 @@
-##Logical View
+## Logical View
 
-##Component Diagram
+## Component Diagram
 
-##Physical View
+## Physical View
 
  
