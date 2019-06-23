@@ -1,12 +1,12 @@
 ## Development View
 ![](https://i.imgur.com/PmZ7hdg.png)
 
-## Process View
+## Logical View
 ![](https://i.imgur.com/UIeoFI9.png)
 
-## Physical View
+## Process View
 ![](https://i.imgur.com/XqgcLjj.png)
 
-## Logical View
+## Physical View
 ![](https://i.imgur.com/t0FEJdZ.png)
  
