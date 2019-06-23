@@ -2,7 +2,7 @@ In this section we will discuss the most frequently asked questions.
 
 # Account questions
 ## How do I create an account?
-Unfortunately, it is not possible to create an account by yourself. We do not value your privacy, and therefore it is only possible to create an account by contacting our support. Once contacted, we will create an account for you. We will send you the username, streaming key and a private key via an USB-Stick. 
+Unfortunately, it is not possible to create an account by yourself. We do not value your privacy, and therefore it is only possible to create an account by contacting our support. Once contacted, we will create an account for you. We will send you the username, streaming key and a private key via a USB thumbdrive. 
 
 ## If I am not able to create an account, how do I get my streaming key?
 You will receive your streaming key when you receive your account information.
