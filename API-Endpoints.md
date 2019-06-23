@@ -53,5 +53,22 @@ Endpoint: /api/stream/
 You should receive a respond that looks like this:
 
 ```
-<>
+[
+    {
+        "_id": <id>,
+        "sessionid": <sessionId>,
+        "streamer": {
+            "username": <username>,
+            "email": <e-mail>,
+            "tokens": <tokens>
+        },
+        "stream": {
+            "key": <key>,
+            "path": <path>,
+            "thumbnail": <thumbnail location>
+        },
+        "__v": 0
+    },
+    ....
+]
 ```
