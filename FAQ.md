@@ -25,8 +25,11 @@ Streaming video and audio is one of the key elements of our application. Node Me
 ## Why Socket.IO?
 Socket.IO allows us to work with web sockets. Web sockets might be 'outdated', but the cool thing about web sockets via Socket.IO, is that we are able to open new web sockets with the same client, without experiencing any issues at all. In theory, we can have an unlimited amount of web sockets and chat rooms.
 
+## Why RTMP?
+RTMP is an old protocol that has been proven true over many years, initially developed by Macromedia it is flash-based. The main reason for choosing RTMP is that it's possible to stream low-latency (about 4 seconds delay) video with great quality! It's also possible to view the flv stream in an HTML5 player using blob! We also had the requirement to have no data loss, this is where RTMP shines since it runs over TCP.
+
 ## Are there any bottlenecks with the current architecture and design?
 Unfortunately, yes. The bitrate is currently not locked. A user is able to use any bitrate he/she wants. This is something that might cause issues in the future, since it isn't very scalable. 
 
-## What is the recommended amount of system specifications?
+## What are the recommended system specifications?
 We were able to stream 50 different streams, with 50 viewers on each client, so a total of 2500 unique users (yes, that is right, **2500** users, on the most basic server in existence). Our project has been hosted on a 1GB RAM, 25GB HDD, 1 Core server. Perhaps that you will be able to run this project on your Smart Toaster in the future.  
